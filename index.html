@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prism Siege &amp; Shardline: free browser games</title>
+<meta name="description" content="Two original browser games: Prism Siege, a neon survival shooter, and Shardline, a block puzzle with color chain reactions. Free, no download, desktop and mobile.">
+<meta property="og:title" content="Prism Siege &amp; Shardline: free browser games">
+<meta property="og:description" content="A neon survival shooter and a block puzzle with color chain reactions. Free in the browser on desktop and mobile.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rorschaaaach.github.io/">
+<meta property="og:image" content="https://rorschaaaach.github.io/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M16 2 28 13 16 30 4 13Z%22 fill=%22%238fd8ff%22 stroke=%22%23fff%22 stroke-width=%222%22/%3E%3C/svg%3E">
+<style>
+  :root { color-scheme: dark; }
+  html { background: #0b0916; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: #e8e6f4;
+    background: radial-gradient(1200px 600px at 50% -10%, #2a2050 0%, #120f22 55%, #0b0916 100%) no-repeat;
+  }
+  main { max-width: 980px; margin: 0 auto; padding: 48px 20px 32px; }
+  h1 { margin: 0 0 6px; font-size: clamp(28px, 5vw, 40px); letter-spacing: 0.01em; }
+  .lead { margin: 0 0 36px; color: #a9a4c6; }
+  .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+  a.card {
+    display: flex; flex-direction: column; text-decoration: none; color: inherit;
+    background: #1a1631; border: 1px solid #2f2a52; border-radius: 16px; overflow: hidden;
+    transition: transform .15s ease, border-color .15s ease;
+  }
+  a.card:hover, a.card:focus-visible { transform: translateY(-3px); border-color: #8fd8ff; outline: none; }
+  a.card img { display: block; width: 100%; height: auto; aspect-ratio: 630 / 500; object-fit: cover; }
+  .body { padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  h2 { margin: 0; font-size: 22px; }
+  .genre { font-size: 13px; color: #8fd8ff; text-transform: uppercase; letter-spacing: .08em; }
+  .body p { margin: 0; color: #c4bfdd; flex: 1; }
+  .play {
+    align-self: flex-start; margin-top: 8px; padding: 10px 22px; border-radius: 999px;
+    background: linear-gradient(180deg, #9fe3ff, #5bb8f0); color: #0d1430; font-weight: 700;
+  }
+  footer { max-width: 980px; margin: 0 auto; padding: 8px 20px 40px; color: #7f7a9e; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Free browser games</h1>
+  <p class="lead">Original games that run in your browser on desktop and mobile. No download, no sign-up.</p>
+  <div class="games">
+    <a class="card" href="shardline/">
+      <img src="img/shardline.jpg" alt="Shardline cover: gem blocks on a puzzle board" width="630" height="500">
+      <div class="body">
+        <span class="genre">Puzzle</span>
+        <h2>Shardline</h2>
+        <p>A block puzzle with color chain reactions. Clear a line with 4 or more blocks of one color and the whole same-color cluster shatters. Endless mode, 60 levels and a daily puzzle.</p>
+        <span class="play">Play</span>
+      </div>
+    </a>
+    <a class="card" href="prism-siege/">
+      <img src="img/prism-siege.jpg" alt="Prism Siege cover: a glowing prism surrounded by neon shapes" width="630" height="500">
+      <div class="body">
+        <span class="genre">Action</span>
+        <h2>Prism Siege</h2>
+        <p>A neon survival shooter. Your weapons fire on their own; you move, dodge and pick an upgrade every level. Survive two bosses to break the siege.</p>
+        <span class="play">Play</span>
+      </div>
+    </a>
+  </div>
+</main>
+<footer>Your progress is saved in this browser.</footer>
+</body>
+</html>

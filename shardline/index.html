@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Shardline</title>
+<meta name="description" content="A block puzzle with color chain reactions. Fit blocks, clear lines and shatter same-color clusters. Classic, Journey and a Daily Puzzle.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M16 2 28 13 16 30 4 13Z%22 fill=%22%238fd8ff%22 stroke=%22%23fff%22 stroke-width=%222%22/%3E%3Cpath d=%22M16 2 28 13 16 30Z%22 fill=%22%237a5cff%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=1.0.0">
+<script>window.__SL_TARGET__="web";window.__SL_VERSION__="1.0.0";</script>
+
+</head>
+<body>
+<div id="app">
+  <canvas id="cv"></canvas>
+  <div id="hud" class="hidden">
+    <div id="topbar">
+      <div class="side"><button id="btn-pause" class="iconbtn" data-act="pause" aria-label="Pause">❚❚</button></div>
+      <div id="center"></div>
+      <div id="right" class="side"></div>
+    </div>
+    <div id="boosters"></div>
+    <div id="hint"></div>
+    <div id="toast"></div>
+  </div>
+  <div id="overlay"></div>
+  <div id="adblock" class="hidden"><div class="spinner"></div></div>
+  <div id="loader">SHARDLINE</div>
+</div>
+<script src="game.js?v=1.0.0"></script>
+</body>
+</html>
